@@ -4,7 +4,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    font-style: normal !important; /* Принудительно отключаем любой наклон */
+    font-style: normal !important; 
 }
 
 body {
