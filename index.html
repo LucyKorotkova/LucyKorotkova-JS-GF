@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Слайдер JS</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="myslider">
+        <nav class="nav-links top">
+            <a href="#" class="nav-link active" data-index="0">Rostov-on-Don, Admiral</a>
+            <a href="#" class="nav-link" data-index="1">Sochi Thieves</a>
+            <a href="#" class="nav-link" data-index="2">Rostov-on-Don Patriotic</a>
+        </nav>
+        <div class="slider-container">
+            <div class="left_side">
+                <div class="description" id="description">
+                    <h1 class="main-title">COMPLETED PROJECTS</h1>
+                    <p class="main-information">
+                        Only a small part of the work performed by our company is presented on the site. For 14 years in the construction
+                        market, we have made happy more than 1000 families.
+                    </p>
+                    <div class="first_flex">
+                        <div class="first_block">
+                            <h2 class="title-location">CITY:</h2>
+                            <p class="location-city">Rostov-on-Don Patriotic</p>
+                        </div>
+                        <div class="second_block">
+                            <h2 class="title-apartment_area">APARTMENT AREA:</h2>
+                            <p class="apartment_area">93 m²</p>
+                        </div>
+                    </div>
+                    <div class="second_flex">
+                        <div class="third_block">
+                            <h2 class="title-repair_time">REPAIR TIME:</h2>
+                            <p class="repair-period">3.5 months</p>
+                        </div>
+                        <div class="forth_block">
+                            <h2 class="title-repair_cost">REPAIR COST:</h2>
+                            <p class="repair_cost-price">Upon request</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="right_side">
+                <div class="slides">
+                    <div class="slide"><img src="./images/zero room.png" alt="Slide 1"></div>
+                    <div class="slide"><img src="./images/firstroom.png" alt="Slide 2"></div>
+                    <div class="slide"><img src="./images/second room.png" alt="Slide 3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="nav_arrows_dots">
+            <button class="prev"><img src="./images/arrow left.svg"></button>
+            <div class="dots">
+                <div class="dot active" data-index="0"></div>
+                <div class="dot" data-index="1"></div>
+                <div class="dot" data-index="2"></div>
+            </div>
+            <button class="next"><img src="./images/arrow right.svg"></button>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+

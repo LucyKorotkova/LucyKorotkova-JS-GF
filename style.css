@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&family=Yeseva+One&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-style: normal !important; /* Принудительно отключаем любой наклон */
+}
+
+body {
+    background-color: #131313;
+    color: white;
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+h1, h2, h3, h4, p, span, a {
+    font-weight: normal;
+}
+
+.myslider {
+    position: relative;
+    width: 90%;
+    max-width: 1300px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    margin: 0 auto;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: flex-start;
+    margin-left: calc(38% + 40px);
+    gap: 40px;
+    font-size: 14px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.3);
+    font-family: 'Yeseva One', serif;
+    font-size: 14px;
+    line-height: 19px;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding-bottom: 6px;
+    letter-spacing: 0.05em;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.nav-links a.active {
+    color: #E3B873;
+    border-bottom: 1px solid #E3B873;
+}
+
+.slider-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+}
+
+.left_side {
+    width: 38%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 482px;
+}
+
+.description {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.main-title {
+    color: #E3B873;
+    font-size: 27px;
+    line-height: 37px;
+    font-family: 'Yeseva One', serif;
+    letter-spacing: -0.07em;
+    text-transform: uppercase;
+}
+
+.main-title-line {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.main-title-line::after {
+    content: '';
+    display: inline-block;
+    width: 90px;
+    height: 1px;
+    background-color: #E3B873;
+}
+
+.main-information {
+    font-size: 14px;
+    line-height: 27px;
+    color: rgba(255, 255, 255, 0.9);
+    font-family: 'Nunito Sans', sans-serif;
+    max-width: 360px;
+}
+
+.first_flex, .second_flex {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+.first_block, .second_block, .third_block, .forth_block {
+    width: 160px;
+}
+
+.title-location,
+.title-apartment_area,
+.title-repair_time,
+.title-repair_cost {
+    color: #E3B873;
+    font-size: 18px;
+    line-height: 25px;
+    font-family: 'Yeseva One', serif;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+}
+
+.location-city,
+.apartment_area,
+.repair-period,
+.repair_cost-price {
+    color: white;
+    font-size: 13px;
+    line-height: 21px;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.nav_arrows_dots {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+.prev, .next {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 0;
+}
+
+.dots {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.dot.active {
+    background: white;
+}
+
+.right_side {
+    width: 62%;
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
+    height: 482px;
+}
+
+.slide {
+    min-width: 100%;
+    height: 482px;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
